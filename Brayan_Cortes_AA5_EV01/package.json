@@ -1,0 +1,29 @@
+{
+  "name": "brayan-cortes-aa5-ev01-servicio-web-auth",
+  "version": "1.0.0",
+  "description": "Evidencia GA7-220501096-AA5-EV01 - Servicio web para registro e inicio de sesión",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test:api": "node scripts/test-api.js"
+  },
+  "keywords": [
+    "sena",
+    "api",
+    "servicio-web",
+    "registro",
+    "login",
+    "express"
+  ],
+  "author": "Brayan Nicolas Cortes Vanegas",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
